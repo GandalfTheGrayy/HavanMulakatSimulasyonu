@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<title>PharmaAssessment Raporu</title>
+<style>
+ body { font-family: Arial, Helvetica, sans-serif; margin: 24px; }
+ h1 { font-size: 22px; margin-bottom: 8px; }
+ section { margin-top: 16px; }
+ table { border-collapse: collapse; margin-top: 8px; }
+ th, td { padding: 6px 10px; border: 1px solid #ddd; }
+ .muted { color: #666; }
+</style>
+</head>
+<body>
+<h1>PharmaAssessment Sonuç Raporu</h1>
+<p class="muted">Tarih: %DATE%</p>
+<p>Katılımcı: <strong>%FULL_NAME%</strong></p>
+<p>Öncelikli Kategori: <strong>%TOP_CATEGORY%</strong></p>
+<section>
+  <h2>Skor Tablosu</h2>
+  %SCORES_TABLE%
+</section>
+<section>
+  <h2>Güçlü Alanlar</h2>
+  <p>%STRENGTH%</p>
+</section>
+<section>
+  <h2>Gelişim Önerileri</h2>
+  <p>%IMPROVE%</p>
+</section>
+<section>
+  <h2>Cevaplar</h2>
+  %ANSWERS%
+</section>
+</body>
+</html>
